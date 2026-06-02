@@ -238,7 +238,7 @@ def main():
         if choice == "1":
             display_statements(student_records)
         elif choice == "2":
-            rede_rewards(student_records)
+            redeem_rewards(student_records)
         elif choice == "3":
             appeal_score(student_records)
         elif choice == "4":
